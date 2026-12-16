@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#101827">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:orientation="horizontal">
+        <FrameLayout android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:background="#000000">
+            <com.ece420.lab7.FixedCameraView android:id="@+id/opencv_camera_preview"
+                android:layout_width="match_parent" android:layout_height="match_parent"
+                android:visibility="gone" />
+            <ImageView android:id="@+id/videoImageView" android:layout_width="match_parent"
+                android:layout_height="match_parent" android:contentDescription="Video frame"
+                android:scaleType="fitCenter" android:visibility="gone" />
+        </FrameLayout>
+        <ScrollView android:layout_width="156dp" android:layout_height="match_parent"
+            android:fillViewport="true">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:padding="8dp" android:gravity="center_vertical" android:orientation="vertical">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="BASKETBALL FINAL" android:textColor="#FFFFFF" android:textSize="16sp"
+                    android:textStyle="bold" android:gravity="center" android:paddingBottom="8dp" />
+                <Button android:id="@+id/selectBallButton" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="1. SELECT BALL" />
+                <Button android:id="@+id/drawHoopButton" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="2. DRAW RIM" />
+                <Button android:id="@+id/startButton" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="START 60s" />
+                <Button android:id="@+id/resetButton" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="RESET" />
+                <Button android:id="@+id/dimensionsButton" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="BALL / RIM SIZE" />
+                <Button android:id="@+id/loadVideoButton" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="LOAD VIDEO" />
+                <Button android:id="@+id/debugButton" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="DEBUG" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+    <TextView android:id="@+id/statusTextView" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:minHeight="44dp" android:maxLines="3"
+        android:padding="8dp" android:text="Keep the tablet fixed. Select the ball, draw the rim, then START."
+        android:textColor="#FFFFFF" android:textSize="14sp" />
+</LinearLayout>

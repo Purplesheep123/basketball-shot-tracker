@@ -1,0 +1,11 @@
+Local face exclusion model; no identity recognition.
+
+Configuration source:
+https://github.com/opencv/opencv/blob/3.4.5/samples/dnn/face_detector/deploy.prototxt
+Weights source:
+https://github.com/opencv/opencv_3rdparty/tree/dnn_samples_face_detector_20170830
+The pretrained weights are supplied by the OpenCV third-party repository; this project does not claim ownership or add a license grant for the weights.
+OpenCV code/dependency retains its upstream license. Legacy Haar XML files retain the notices in their file headers.
+
+face_deploy.prototxt SHA256 f62621cac923d6f37bd669298c428bb7ee72233b5f8c3389bb893e35ebbcf795
+res10_300x300_ssd_iter_140000.caffemodel SHA256 2a56a11a57a4a295956b0660b4a3d76bbdca2206c4961cea8efe7d95c7cb2f2d
